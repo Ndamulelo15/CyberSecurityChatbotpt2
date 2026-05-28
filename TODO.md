@@ -1,15 +1,15 @@
-# TODO: Complete ✅
+## Documentation
+- [x] Update `README.md` to remove merge-conflict markers and reflect the WPF app.
+- [x] Update workflow instructions in `README.md`.
+- [x] Add `WORKFLOW.md` with CI workflow explanation.
 
-# NEW: GitHub Workflow
+## GitHub Actions
+- [x] Create/update `.github/workflows/dotnet.yml` for WPF CI.
+- [x] Ensure workflow uses `windows-latest`.
+- [x] Ensure workflow uses `.NET 10.0.x`.
+- [x] Remove/avoid `dotnet test` step (no test projects).
 
-- [ ] Step 1: Update TODO.md with workflow tasks ✅
-- [ ] Step 2: Create .github/workflows/dotnet.yml
-- [x] Step 3: Update README.md with CI badge & workflow section
-- [x] Step 4: Verify workflow syntax ✅
-- [x] Step 5: Instructions for GitHub push/test ✅
+## Validation
+- [ ] Run `dotnet build -c Release` and `dotnet publish -c Release` locally and verify no build errors.
+- [ ] (Optional) Verify GitHub Actions runs and produces a `CyberSecurityChatbot-WPF` artifact.
 
-- [ ] Step 1: Create TODO.md ✅ (done)
-- [x] Step 2: Create README.md with all project details
-- [x] Step 3: Review and verify README.md content
-- [x] Step 4: Test project run (`dotnet run`) and update instructions if needed
-- [x] Step 5: Mark complete ✅
